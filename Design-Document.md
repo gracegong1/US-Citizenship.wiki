@@ -9,16 +9,24 @@ A user opens the app and can select whether they want to review, take a mock tes
 ​
 # Technical
 ## Models
-[What data are we dealing with? What classes will we create for that data?]
+Question
+question: String
+correctAnswers: array of strings
+incorrectAnswers: array of String
+answer: Int
+
 ​
 ## Views
-[What custom views do we need to create? Include pictures of your prototypes/sketches!]
+launchscreenView.storyboard
+homescreenView.storyboard
+
 ​
-## Controllers
-[What controllers will we need? What will they do?]
+## Controllers* 
+homescreenViewController
+
 ​
 ## Other
-[Any other frameworks / things we will need? Helpers? Services?]
+a .strings file that contains the language stuff
 ​
 # Weekly Milestone
 ## Week 4 - Usable Build
@@ -27,7 +35,6 @@ A user opens the app and can select whether they want to review, take a mock tes
 - Build All UI
 - create IB Outlet and Actions
 - Work on review functionality
-- 
 - have usable build by end of the week
 
 ## Week 5 - Finish Features
