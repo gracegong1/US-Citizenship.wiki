@@ -17,11 +17,11 @@ Question
 
 ​
 ## Views
-- launchscreenView.storyboard
-- homescreenView.storyboard
-- reviewView.storyboard
-- testView.storyboard
-- listView.storyboard
+- launchscreen.storyboard
+- homescreen.storyboard
+- review.storyboard
+- test.storyboard
+- list.storyboard
 - stats.storyboard
 
 
